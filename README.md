@@ -8,7 +8,7 @@ Independent router software by **Florin Ciobanu · Just4IT**. Choose a package b
 
 <!-- catalog:start -->
 
-**1 project** · 0 SPK downloads across the releases shown
+**2 projects** · 2 SPK downloads across the releases shown
 
 ### <img src="assets/reverse-proxy.png" width="36" alt=""> [Reverse Proxy Pro Community](https://github.com/boby231981/SRM-Reverse-Proxy-Pro)
 
@@ -16,9 +16,15 @@ Advanced HTTPS reverse proxy for Synology Router Manager with WebSocket support,
 
 **RT6600ax** · SRM 1.3 · Cypress ARM64 · Unsigned preview, hardware validation pending
 
-Community preview **v1.4.0-0006** · 30 Dec 2026 · 0 SPK downloads
+Community preview **v1.4.0-0006** · 30 Dec 2026 · 2 SPK downloads
 
 [**Download SPK ↓**](https://github.com/boby231981/SRM-Reverse-Proxy-Pro/releases/download/v1.4.0-0006/ReverseProxyProCommunity-1.4.0-cypress.spk) · [Checksums](https://github.com/boby231981/SRM-Reverse-Proxy-Pro/releases/download/v1.4.0-0006/SHA256SUMS.txt) · [Release notes](https://github.com/boby231981/SRM-Reverse-Proxy-Pro/releases/tag/v1.4.0-0006) · [All versions](https://github.com/boby231981/SRM-Reverse-Proxy-Pro/releases) · [Issues](https://github.com/boby231981/SRM-Reverse-Proxy-Pro/issues)
+
+### [Router Monitor](https://github.com/boby231981/SRM-Router-Monitor)
+
+Live system and traffic charts, WAN health, DNS diagnostics and manual router-side LibreSpeed tests for Synology RT6600ax.
+
+**No public release yet** · [View project](https://github.com/boby231981/SRM-Router-Monitor)
 
 <!-- catalog:end -->
 
