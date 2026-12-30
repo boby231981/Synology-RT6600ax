@@ -1,0 +1,35 @@
+name: Refresh SRM packages
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/catalog.yml'
+      - 'scripts/**'
+permissions:
+  contents: write
+concurrency:
+  group: srm-catalog
+  cancel-in-progress: false
+jobs:
+  discover:
+    if: github.repository == 'boby231981/Synology-RT6600ax' && github.ref_name == github.event.repository.default_branch && github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 -m unittest discover -s scripts -v
+      - name: Discover public packages and releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/catalog.py
+      - name: Publish changes to the catalog
+        run: |
+          set -eu
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- README.md
+          git commit -m "Refresh SRM package catalog"
+          git push
