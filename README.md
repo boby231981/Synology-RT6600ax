@@ -8,7 +8,7 @@ Independent router software by **Florin Ciobanu · Just4IT**. Choose a package b
 
 <!-- catalog:start -->
 
-**2 projects** · 2 SPK downloads across the releases shown
+**2 projects** · 3 SPK downloads across the releases shown
 
 ### <img src="assets/reverse-proxy.png" width="36" alt=""> [Reverse Proxy Pro Community](https://github.com/boby231981/SRM-Reverse-Proxy-Pro)
 
@@ -24,7 +24,9 @@ Community preview **v1.4.0-0006** · 30 Dec 2026 · 2 SPK downloads
 
 Live system and traffic charts, WAN health, DNS diagnostics and manual router-side LibreSpeed tests for Synology RT6600ax.
 
-**No public release yet** · [View project](https://github.com/boby231981/SRM-Router-Monitor)
+Release **v1.6.1-0002** · 30 Dec 2026 · 1 SPK downloads
+
+[**Download SPK ↓**](https://github.com/boby231981/SRM-Router-Monitor/releases/download/v1.6.1-0002/SRMRouterMonitorCommunity-1.6.1-cypress.spk) · [Checksums](https://github.com/boby231981/SRM-Router-Monitor/releases/download/v1.6.1-0002/SHA256SUMS.txt) · [Release notes](https://github.com/boby231981/SRM-Router-Monitor/releases/tag/v1.6.1-0002) · [All versions](https://github.com/boby231981/SRM-Router-Monitor/releases) · [Issues](https://github.com/boby231981/SRM-Router-Monitor/issues)
 
 <!-- catalog:end -->
 
